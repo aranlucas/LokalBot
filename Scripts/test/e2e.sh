@@ -2,7 +2,7 @@
 set -uo pipefail
 
 BIN="${LOKALBOT_APP:-/Applications/LokalBot.app}/Contents/MacOS/LokalBot"
-[ -x "$BIN" ] || { echo "no binary at $BIN — run Scripts/build/install-app.sh first"; exit 2; }
+[ -x "$BIN" ] || { echo "no binary at $BIN — run Scripts/build/reinstall-preserve-permissions.sh first"; exit 2; }
 
 ROOT=$(mktemp -d /tmp/lokalbot-e2e.XXXXXX)
 export LOKALBOT_STORAGE_ROOT="$ROOT"
